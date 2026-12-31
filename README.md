@@ -11,3 +11,7 @@
 | :--- | :--- | :--- | :--- |
 | Основы Git и GitHub | Stepik | 31.12.2026 | [Открыть](certificates/certificate-252829-5064d98.pdf) |
 | Система контроля версий. Git/Gitlab | Stepik | 29.12.2026 | [Открыть](certificates/cert-1.jpg) |
+
+## GitHub Pages
+
+Опубликованная страница-оглавление: [https://okhgrisha.github.io/git-lab-okhlivankin/](https://okhgrisha.github.io/git-lab-okhlivankin/)
