@@ -1,15 +1,15 @@
 import datetime as dt
 
-g = int(input())
-m = int(input())
-n = int(input())
+g = int(input("Введите год: "))
+m = int(input("Введите номер месяца: "))
+n = int(input("Введите число: "))
 
-today = dt.datetime(year=g, month=m, day=n)
-day = 60 * 60 * 24
+today = dt.date(year=g, month=m, day=n)
+one_day = dt.timedelta(days=1)
 
-yesterday = dt.datetime.fromtimestamp(today.timestamp() - day)
-tommorow = dt.datetime.fromtimestamp(today.timestamp() + day)
+yesterday = today - one_day
+tomorrow = today + one_day
 
-print(f"Вчера: {yesterday.date()}")
-print(f"Сегондя: {today.date()}")
-print(f"Завтра: {tommorow.date()}")
+print(f"Вчера: {yesterday}")
+print(f"Сегодня: {today}")
+print(f"Завтра: {tomorrow}")
